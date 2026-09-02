@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plast — Screenwriting & Production for Indie Filmmakers</title>
+<style>
+  :root {
+    --bg: #0b0b0c;
+    --bg-raised: #141416;
+    --line: #26262a;
+    --text: #ededee;
+    --text-dim: #9a9a9f;
+    --red: #e6483a;
+    --red-glow: rgba(230, 72, 58, 0.35);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5;
+  }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  /* Hero */
+  header.hero {
+    padding: 96px 0 72px;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .wordmark {
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    color: var(--text-dim);
+    margin-bottom: 28px;
+  }
+
+  h1 {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    max-width: 620px;
+    margin: 0 auto 20px;
+  }
+
+  h1 span { color: var(--red); }
+
+  .tagline {
+    font-size: 18px;
+    color: var(--text-dim);
+    max-width: 460px;
+    margin: 0 auto 40px;
+  }
+
+  .downloads {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: transform 0.15s ease;
+  }
+
+  .btn:hover { transform: translateY(-1px); }
+
+  .btn-primary {
+    background: var(--red);
+    color: #fff;
+    box-shadow: 0 0 24px var(--red-glow);
+  }
+
+  .btn-secondary {
+    background: var(--bg-raised);
+    color: var(--text);
+    border: 1px solid var(--line);
+  }
+
+  .version-note {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--text-dim);
+  }
+
+  /* Sections */
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+
+  h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .section-intro {
+    color: var(--text-dim);
+    font-size: 15px;
+    max-width: 480px;
+    margin-bottom: 36px;
+  }
+
+  /* Screenshot placeholder */
+  .shot {
+    width: 100%;
+    aspect-ratio: 16/10;
+    background: var(--bg-raised);
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-dim);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+
+  /* Features */
+  .features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .feature h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .feature p {
+    font-size: 14px;
+    color: var(--text-dim);
+  }
+
+  /* Gatekeeper */
+  .notice {
+    background: var(--bg-raised);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 28px;
+  }
+
+  .notice h3 { font-size: 17px; margin-bottom: 10px; }
+
+  .notice p { color: var(--text-dim); font-size: 14px; margin-bottom: 14px; }
+
+  .notice ol { color: var(--text-dim); font-size: 14px; padding-left: 20px; }
+  .notice li { margin-bottom: 6px; }
+
+  /* Video */
+  .video-embed {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: var(--bg-raised);
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-dim);
+    font-size: 14px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 48px 0 80px;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 14px;
+  }
+
+  footer a { color: var(--red); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 36px; }
+    .features { grid-template-columns: 1fr; }
+    header.hero { padding: 64px 0 48px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="wordmark">PLAST</div>
+    <h1>Write, break down, and board your film <span>in one place.</span></h1>
+    <p class="tagline">A free desktop app for indie filmmakers — screenwriting, shot lists, checklists, and storyboards, built by a filmmaker who needed it too.</p>
+    <div class="downloads">
+      <!-- 🔧 Replace href with your GitHub Release download links -->
+      <a href="#" class="btn btn-primary">Download for Mac</a>
+      <a href="#" class="btn btn-secondary">Download for Windows</a>
+    </div>
+    <p class="version-note">v1.0.0 · Free · No account required</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>See it in action</h2>
+    <p class="section-intro">A quick look at the screenplay editor, shot list, and export.</p>
+    <!-- 🔧 Replace with your YouTube tutorial embed once ready. Example:
+         <iframe width="100%" height="100%" src="https://www.youtube.com/embed/YOUR_VIDEO_ID" title="Plast walkthrough" frameborder="0" allowfullscreen></iframe>
+    -->
+    <div class="video-embed">🔧 Tutorial video embed goes here</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What's inside</h2>
+    <p class="section-intro">Everything from first draft to shot day, in one app.</p>
+
+    <!-- 🔧 Replace with a real screenshot of the editor -->
+    <div class="shot">🔧 Screenshot: Screenplay Editor</div>
+
+    <div class="features">
+      <div class="feature">
+        <h3>Screenplay Editor</h3>
+        <p>Industry-standard formatting, character memory, draft versions, PDF export.</p>
+      </div>
+      <div class="feature">
+        <h3>Shot List</h3>
+        <p>Linked directly to your script — no re-typing scenes or characters.</p>
+      </div>
+      <div class="feature">
+        <h3>Production Checklist</h3>
+        <p>Track props and prep by scene and shoot day, export to CSV.</p>
+      </div>
+      <div class="feature">
+        <h3>Storyboard</h3>
+        <p>Attach images to shots for a visual reference alongside the breakdown.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>About the Windows / Mac security warning</h2>
+    <div class="notice">
+      <h3>Nothing to worry about — here's why you're seeing it</h3>
+      <p>Plast is an independent app, built by a single filmmaker without a paid commercial certificate (a few hundred euros a year — something I'll invest in once the project grows). This is the same warning you'll see on many small free tools. It doesn't mean anything is wrong.</p>
+      <ol>
+        <li><strong>Mac:</strong> Right-click the app → "Open" → "Open" again in the dialog.</li>
+        <li><strong>Windows:</strong> Click "More info" → "Run anyway."</li>
+        <li>Want to double-check yourself? Scan the file with Windows Defender or upload it to VirusTotal before opening.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Made for filmmakers by <a href="https://www.youtube.com/@yourchannel">Plastic Factory Films</a></p>
+    <!-- 🔧 Replace with your actual YouTube channel link -->
+    <p style="margin-top: 8px;">Try Plast, then tell me what's missing — <a href="mailto:you@example.com">I'd love your feedback</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
